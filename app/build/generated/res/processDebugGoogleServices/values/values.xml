@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">80586813019</string>
+    <string name="google_api_key" translatable="false">AIzaSyDg6OE84awV17EcF5Fbf0TdfPbNt_a4CB8</string>
+    <string name="google_app_id" translatable="false">1:80586813019:android:5367b7f5bcb5df14fc997e</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDg6OE84awV17EcF5Fbf0TdfPbNt_a4CB8</string>
+    <string name="google_storage_bucket" translatable="false">kutirakone-14202.firebasestorage.app</string>
+    <string name="project_id" translatable="false">kutirakone-14202</string>
+</resources>

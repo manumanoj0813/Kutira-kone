@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.example.kutirakone.app-mergeDebugResources-46:/layout/item_fabric.xml",
+        "source": "com.example.kutirakone.app-main-49:/layout/item_fabric.xml"
+    },
+    {
+        "merged": "com.example.kutirakone.app-mergeDebugResources-46:/layout/activity_main.xml",
+        "source": "com.example.kutirakone.app-main-49:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.kutirakone.app-mergeDebugResources-46:/layout/activity_upload.xml",
+        "source": "com.example.kutirakone.app-main-49:/layout/activity_upload.xml"
+    },
+    {
+        "merged": "com.example.kutirakone.app-mergeDebugResources-46:/layout/activity_login.xml",
+        "source": "com.example.kutirakone.app-main-49:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.kutirakone.app-mergeDebugResources-46:/layout/activity_fabric_detail.xml",
+        "source": "com.example.kutirakone.app-main-49:/layout/activity_fabric_detail.xml"
+    }
+]
