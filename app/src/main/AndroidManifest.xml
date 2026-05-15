@@ -10,7 +10,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.KutiraKone">
         <activity
-            android:name=".ui.UploadActivity"
+            android:name=".ui.AddFabricActivity"
             android:exported="false" />
         <activity
             android:name=".ui.FabricDetailActivity"

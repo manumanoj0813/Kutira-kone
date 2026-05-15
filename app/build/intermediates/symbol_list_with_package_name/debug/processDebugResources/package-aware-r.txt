@@ -3251,9 +3251,8 @@ id browser_actions_menu_item_text
 id browser_actions_menu_items
 id browser_actions_menu_view
 id btnAuth
-id btnPickImage
 id btnRequest
-id btnUpload
+id btnSave
 id buttonPanel
 id cache_measures
 id callMeasure
@@ -3276,7 +3275,6 @@ id clip_horizontal
 id clip_vertical
 id clockwise
 id closest
-id coil_request_manager
 id collapseActionView
 id compress
 id confirm_button
@@ -3397,8 +3395,6 @@ id inward
 id is_pooling_container_tag
 id italic
 id item_touch_helper_previous_elevation
-id ivFabric
-id ivPreview
 id jumpToEnd
 id jumpToStart
 id labeled
@@ -3798,10 +3794,10 @@ layout abc_search_dropdown_item_icons_2line
 layout abc_search_view
 layout abc_select_dialog_material
 layout abc_tooltip
+layout activity_add_fabric
 layout activity_fabric_detail
 layout activity_login
 layout activity_main
-layout activity_upload
 layout browser_actions_context_menu_page
 layout browser_actions_context_menu_row
 layout custom_dialog

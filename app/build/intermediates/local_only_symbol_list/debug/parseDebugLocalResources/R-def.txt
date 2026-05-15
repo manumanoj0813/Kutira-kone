@@ -7,9 +7,8 @@ color teal_200
 color white
 id action_logout
 id btnAuth
-id btnPickImage
 id btnRequest
-id btnUpload
+id btnSave
 id etDescription
 id etEmail
 id etPassword
@@ -18,8 +17,6 @@ id etSize
 id fabAdd
 id inputEmail
 id inputPassword
-id ivFabric
-id ivPreview
 id recyclerView
 id spinnerFilter
 id spinnerMaterial
@@ -30,10 +27,10 @@ id tvPrice
 id tvSize
 id tvTitle
 id tvToggleMode
+layout activity_add_fabric
 layout activity_fabric_detail
 layout activity_login
 layout activity_main
-layout activity_upload
 layout item_fabric
 menu menu_main
 string app_name

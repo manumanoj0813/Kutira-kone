@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.kutirakone.app-mergeDebugResources-45:/values-en-rXC/values-en-rXC.xml",
+            "outputFile": "com.example.kutirakone.app-mergeDebugResources-44:/values-en-rXC/values-en-rXC.xml",
             "map": [
                 {
                     "source": "C:\\Users\\manum\\.gradle\\caches\\9.0.0\\transforms\\dc34a24bb1874785a4563d13a894ee88\\transformed\\credentials-1.2.0-rc01\\res\\values-en-rXC\\values-en-rXC.xml",

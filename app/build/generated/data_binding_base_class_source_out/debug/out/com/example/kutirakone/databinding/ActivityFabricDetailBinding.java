@@ -4,7 +4,6 @@ package com.example.kutirakone.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.ImageView;
 import android.widget.ScrollView;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
@@ -25,9 +24,6 @@ public final class ActivityFabricDetailBinding implements ViewBinding {
   public final MaterialButton btnRequest;
 
   @NonNull
-  public final ImageView ivFabric;
-
-  @NonNull
   public final TextView tvDescription;
 
   @NonNull
@@ -40,12 +36,10 @@ public final class ActivityFabricDetailBinding implements ViewBinding {
   public final TextView tvSize;
 
   private ActivityFabricDetailBinding(@NonNull ScrollView rootView,
-      @NonNull MaterialButton btnRequest, @NonNull ImageView ivFabric,
-      @NonNull TextView tvDescription, @NonNull TextView tvMaterial, @NonNull TextView tvPrice,
-      @NonNull TextView tvSize) {
+      @NonNull MaterialButton btnRequest, @NonNull TextView tvDescription,
+      @NonNull TextView tvMaterial, @NonNull TextView tvPrice, @NonNull TextView tvSize) {
     this.rootView = rootView;
     this.btnRequest = btnRequest;
-    this.ivFabric = ivFabric;
     this.tvDescription = tvDescription;
     this.tvMaterial = tvMaterial;
     this.tvPrice = tvPrice;
@@ -85,12 +79,6 @@ public final class ActivityFabricDetailBinding implements ViewBinding {
         break missingId;
       }
 
-      id = R.id.ivFabric;
-      ImageView ivFabric = ViewBindings.findChildViewById(rootView, id);
-      if (ivFabric == null) {
-        break missingId;
-      }
-
       id = R.id.tvDescription;
       TextView tvDescription = ViewBindings.findChildViewById(rootView, id);
       if (tvDescription == null) {
@@ -115,8 +103,8 @@ public final class ActivityFabricDetailBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityFabricDetailBinding((ScrollView) rootView, btnRequest, ivFabric,
-          tvDescription, tvMaterial, tvPrice, tvSize);
+      return new ActivityFabricDetailBinding((ScrollView) rootView, btnRequest, tvDescription,
+          tvMaterial, tvPrice, tvSize);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

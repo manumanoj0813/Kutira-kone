@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.kutirakone.app-mergeDebugResources-45:/values-en-rIN/values-en-rIN.xml",
+            "outputFile": "com.example.kutirakone.app-mergeDebugResources-44:/values-en-rIN/values-en-rIN.xml",
             "map": [
                 {
                     "source": "C:\\Users\\manum\\.gradle\\caches\\9.0.0\\transforms\\dbefcfe1553d2bbfaa782b6239a7dded\\transformed\\browser-1.4.0\\res\\values-en-rIN\\values-en-rIN.xml",

@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.kutirakone.app-mergeDebugResources-45:/values-v23/values-v23.xml",
+            "outputFile": "com.example.kutirakone.app-mergeDebugResources-44:/values-v23/values-v23.xml",
             "map": [
                 {
                     "source": "C:\\Users\\manum\\.gradle\\caches\\9.0.0\\transforms\\d5be04c145a01a61ed47204b22cb9f97\\transformed\\cardview-1.0.0\\res\\values-v23\\values-v23.xml",

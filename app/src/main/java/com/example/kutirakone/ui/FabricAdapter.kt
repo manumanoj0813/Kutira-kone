@@ -3,7 +3,6 @@ package com.example.kutirakone.ui
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
-import coil.load
 import com.example.kutirakone.data.Fabric
 import com.example.kutirakone.databinding.ItemFabricBinding
 
@@ -23,9 +22,9 @@ class FabricAdapter(
     override fun onBindViewHolder(holder: FabricViewHolder, position: Int) {
         val fabric = fabrics[position]
         with(holder.binding) {
-            ivFabric.load(fabric.imageUrl)
             tvMaterial.text = fabric.material
             tvSize.text = "Size: ${fabric.size}"
+            tvPrice.text = fabric.price
             root.setOnClickListener { onFabricClick(fabric) }
         }
     }

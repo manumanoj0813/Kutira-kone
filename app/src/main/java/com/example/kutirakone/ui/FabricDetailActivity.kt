@@ -3,7 +3,6 @@ package com.example.kutirakone.ui
 import android.os.Bundle
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
-import coil.load
 import com.example.kutirakone.databinding.ActivityFabricDetailBinding
 import com.example.kutirakone.util.FirebaseRefs
 
@@ -40,7 +39,6 @@ class FabricDetailActivity : AppCompatActivity() {
                     finish()
                     return@addOnSuccessListener
                 }
-                binding.ivFabric.load(doc.getString("imageUrl").orEmpty())
                 binding.tvMaterial.text = doc.getString("material").orEmpty()
                 binding.tvSize.text = "Size: ${doc.getString("size").orEmpty()}"
                 binding.tvPrice.text = "Price / Swap: ${doc.getString("price").orEmpty()}"

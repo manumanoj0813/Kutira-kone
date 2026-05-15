@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.kutirakone.app-mergeDebugResources-45:/values-h320dp-port-v13/values-h320dp-port-v13.xml",
+            "outputFile": "com.example.kutirakone.app-mergeDebugResources-44:/values-h320dp-port-v13/values-h320dp-port-v13.xml",
             "map": [
                 {
                     "source": "C:\\Users\\manum\\.gradle\\caches\\9.0.0\\transforms\\6dd79e257aa394f1c712332304ac698c\\transformed\\material-1.12.0\\res\\values-h320dp-port-v13\\values-h320dp-port-v13.xml",

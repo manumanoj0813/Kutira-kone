@@ -37,7 +37,7 @@
         android:layout_height="wrap_content"
         android:layout_gravity="bottom|end"
         android:layout_margin="16dp"
-        android:contentDescription="Upload fabric"
+        android:contentDescription="Add fabric"
         android:src="@android:drawable/ic_input_add"
         app:tint="@android:color/white" />
 

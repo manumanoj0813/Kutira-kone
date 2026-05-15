@@ -40,7 +40,7 @@ class MainActivity : AppCompatActivity() {
         setupMaterialFilter()
 
         binding.fabAdd.setOnClickListener {
-            startActivity(Intent(this, UploadActivity::class.java))
+            startActivity(Intent(this, AddFabricActivity::class.java))
         }
     }
 
@@ -85,7 +85,6 @@ class MainActivity : AppCompatActivity() {
                 allFabrics = snapshot.documents.map { doc ->
                     Fabric(
                         id = doc.getString("id") ?: doc.id,
-                        imageUrl = doc.getString("imageUrl").orEmpty(),
                         material = doc.getString("material").orEmpty(),
                         size = doc.getString("size").orEmpty(),
                         description = doc.getString("description").orEmpty(),

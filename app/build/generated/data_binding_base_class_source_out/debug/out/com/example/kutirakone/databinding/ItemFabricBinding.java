@@ -4,7 +4,6 @@ package com.example.kutirakone.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.ImageView;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -21,19 +20,19 @@ public final class ItemFabricBinding implements ViewBinding {
   private final CardView rootView;
 
   @NonNull
-  public final ImageView ivFabric;
+  public final TextView tvMaterial;
 
   @NonNull
-  public final TextView tvMaterial;
+  public final TextView tvPrice;
 
   @NonNull
   public final TextView tvSize;
 
-  private ItemFabricBinding(@NonNull CardView rootView, @NonNull ImageView ivFabric,
-      @NonNull TextView tvMaterial, @NonNull TextView tvSize) {
+  private ItemFabricBinding(@NonNull CardView rootView, @NonNull TextView tvMaterial,
+      @NonNull TextView tvPrice, @NonNull TextView tvSize) {
     this.rootView = rootView;
-    this.ivFabric = ivFabric;
     this.tvMaterial = tvMaterial;
+    this.tvPrice = tvPrice;
     this.tvSize = tvSize;
   }
 
@@ -64,15 +63,15 @@ public final class ItemFabricBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
-      id = R.id.ivFabric;
-      ImageView ivFabric = ViewBindings.findChildViewById(rootView, id);
-      if (ivFabric == null) {
-        break missingId;
-      }
-
       id = R.id.tvMaterial;
       TextView tvMaterial = ViewBindings.findChildViewById(rootView, id);
       if (tvMaterial == null) {
+        break missingId;
+      }
+
+      id = R.id.tvPrice;
+      TextView tvPrice = ViewBindings.findChildViewById(rootView, id);
+      if (tvPrice == null) {
         break missingId;
       }
 
@@ -82,7 +81,7 @@ public final class ItemFabricBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ItemFabricBinding((CardView) rootView, ivFabric, tvMaterial, tvSize);
+      return new ItemFabricBinding((CardView) rootView, tvMaterial, tvPrice, tvSize);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

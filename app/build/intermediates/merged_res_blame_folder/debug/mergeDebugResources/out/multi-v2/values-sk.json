@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.example.kutirakone.app-mergeDebugResources-45:/values-sk/values-sk.xml",
+            "outputFile": "com.example.kutirakone.app-mergeDebugResources-44:/values-sk/values-sk.xml",
             "map": [
                 {
                     "source": "C:\\Users\\manum\\.gradle\\caches\\9.0.0\\transforms\\dbefcfe1553d2bbfaa782b6239a7dded\\transformed\\browser-1.4.0\\res\\values-sk\\values-sk.xml",
@@ -57,7 +57,7 @@
                     }
                 },
                 {
-                    "source": "C:\\Users\\manum\\.gradle\\caches\\9.0.0\\transforms\\3d4450df10d7fd409ae04fe7d330c577\\transformed\\play-services-base-18.1.0\\res\\values-sk\\values.xml",
+                    "source": "C:\\Users\\manum\\.gradle\\caches\\9.0.0\\transforms\\99978ee52c3259ebcc2daac8b3baca40\\transformed\\play-services-base-18.0.1\\res\\values-sk\\values.xml",
                     "from": {
                         "startLines": "4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20",
                         "startColumns": "0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0",
